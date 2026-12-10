@@ -40,6 +40,13 @@ There are two choices, a regular build that just updates the MicroPython firmwar
 
 ## Other Resources
 
+Looking for inspiration for your next Presto project?
+
+[Awesome Pimoroni Presto](https://github.com/jake1164/awesome-pimoroni-presto) — A community-maintained collection of Presto projects, games, dashboards, tutorials, development tools and other resources.
+
+- [Browse the project list](https://github.com/jake1164/awesome-pimoroni-presto)
+- [Explore the interactive project gallery](https://jake1164.github.io/awesome-Pimoroni-Presto/)
+
 Links to community projects and other resources that you might find helpful can be found below. Note that these code examples have not been written/tested by us and we're not able to offer support with them.
 
 - PrestoDeck (Spotify Music Player) - [Youtube](https://www.youtube.com/watch?v=iOz5XUVkFkY) / [Github](https://github.com/fatihak/PrestoDeck)
