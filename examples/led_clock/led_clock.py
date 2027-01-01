@@ -452,6 +452,7 @@ def get_reading(entity_id):
 def update_readings():
     global readings, status
     if not HA_HOST or not HA_TOKEN:
+        status = ""     # clear any offline message
         return
     values = []
     for label, entity_id in HA_ITEMS[:3]:
